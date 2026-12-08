@@ -174,6 +174,7 @@ class WorkflowStats:
     orphaned_files_found: int = 0
     torrents_kept_hardlink_failures: int = 0
     torrents_kept_file_errors: int = 0
+    torrents_kept_excluded: int = 0
     deletions_skipped_cap: int = 0
     deletion_reasons: dict = None
     deleted_torrents: List[str] = None

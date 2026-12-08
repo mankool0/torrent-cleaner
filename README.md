@@ -24,6 +24,7 @@ Copy `.env.example` and configure:
 | `QBITTORRENT_PASSWORD` | *required* | Web UI password |
 | `TORRENT_DIR` | `/data/torrents` | Torrent data path (inside container) |
 | `MEDIA_LIBRARY_DIR` | `/data/media` | Media library path (inside container) |
+| `EXCLUDE_PATHS` | *(empty)* | Comma-separated paths; torrents saved under them are never deleted or hardlink-fixed |
 | `PATH_ALIASES` | *(empty)* | Symlinks to bridge qBittorrent's paths into a single mount (see Volume Mounts) |
 | `DATA_DIR` | `/app/data/torrent-cleaner` | Cache and logs directory |
 | `DELETION_CRITERIA` | `30d 2.0` | Deletion rules (see below) |
